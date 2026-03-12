@@ -8,10 +8,10 @@ for (let i = 0; i < sor; i++) {
     let matrixSor = []
     for (let j = 0; j < oszlop; j++) {
         let randomNumber = Math.floor(Math.random() * (max - min + 1)+ min)
-        matrix.push(random)
+        matrixSor.push(randomNumber)
         //console.log(randomNumber)
     }
-    matrix.log(matrixSor)
+    matrix.push(matrixSor)
 }
 console.log(matrix)
 
@@ -20,22 +20,23 @@ for(const sor of  matrix) {
      for (const element of sor) {
         matrixkiiras += element + ""
      }
-     matrixKiiras += elemet + "\n"
+     matrixkiiras += element + "\n"
 }
 
-console.log(matrixKiiras)
+console.log(matrixkiiras)
 
 let matrixKiirasFor = ''
-for (let i = 0; i matrix.length; i++) {
+for (let i = 0; i < matrix.length; i++) {
     for (let j = 0; j < matrix[i].length; j++)
         matrixkiiras += element + " "
 }
+
 
 console.log(matrixKiirasFor)
 
 
 let sorOsszegek =  []
-for (const of matrix) {
+for (const sor of matrix) {
     let sorOsszeg = 0
     for(const element of sor)  {
         sorOsszeg += element
@@ -55,8 +56,18 @@ for(let i = 0; i < matrix.length; i++) {
     for (let j = 0; j < matrix[i].length; j++) {
         oszlopOsszeg += matrix[j][i]
     }
+    oszlopOsszegek.push(oszlopOsszeg) 
 }
 
-oszlopOsszegek.push(oszlopOsszeg) {
-    console.log(element)
+
+
+let foAtloosszeg = 0
+let mellekAtlooszeg = 0
+for (let i = 0; i < matrix.length; i++) {
+    foAtloosszeg += matrix[i][i]
+    mellekAtlooszeg += matrix[i][matrix.length-1]
 }
+
+console.log("Átló")
+console.log(foAtloosszeg)
+console.log(mellekAtlooszeg)
